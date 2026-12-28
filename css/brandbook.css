@@ -191,3 +191,6 @@ figure.im>div{overflow:hidden}
 .sub a{flex:none}
 .ig{background:none;border:0;gap:0;padding:0 1px 1px 0}.ig button{border:1px solid var(--lin);margin:0 -1px -1px 0}
 @media(min-width:700px){.ph-m::after{background:linear-gradient(180deg,rgba(0,0,0,.3),rgba(0,0,0,.12) 24%,rgba(0,0,0,.5) 52%,rgba(0,0,0,.8) 78%,rgba(0,0,0,.94))}}
+
+/* okno e-mail */
+#ml{width:min(92vw,480px);padding:32px 28px 28px}#ml h3{padding-right:44px}#ml dl{display:grid;grid-template-columns:56px 1fr;gap:6px 12px;margin:20px 0 24px;font-size:14px}#ml dt{color:var(--gra)}#ml dd{overflow-wrap:anywhere}#ml .btn{width:100%;margin-top:10px}

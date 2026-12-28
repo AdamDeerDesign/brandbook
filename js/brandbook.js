@@ -38,5 +38,13 @@ $("#dpng").onclick=()=>{const m=new Image();m.onload=()=>{const c=document.creat
 $("#dcp").onclick=async()=>{await copy(file("currentColor"));$("#dcp").textContent="Skopiowano";setTimeout(()=>$("#dcp").textContent="Kopiuj kod SVG",1800)}}
 // powiększenie
 const lb=$("#lb");document.addEventListener("click",e=>{const b=e.target.closest(".z-i");if(!b)return;const i=$("img",b);$("img",lb).src=i.src;$("img",lb).alt=i.alt;$("p",lb).textContent=i.alt;lb.showModal()});
+// e-mail: wybór programu zamiast od razu domyślnej poczty
+const md=document.createElement("dialog");md.id="ml";md.setAttribute("aria-labelledby","mlh");
+md.innerHTML=`<button class="cl" aria-label="Zamknij"><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><h3 id="mlh">Napisz do opiekuna brandbooka</h3><dl><dt>Do</dt><dd id="mlt"></dd><dt>Temat</dt><dd id="mls"></dd></dl><a class="btn p" id="mlo" target="_blank" rel="noopener">Otwórz Outlook w przeglądarce</a><a class="btn s" id="mld">Otwórz program pocztowy</a><button class="btn s" id="mlc">Kopiuj adres i temat</button>`;
+document.body.append(md);let ms="";
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="mailto:"]');if(!a||a.id==="mld")return;e.preventDefault();
+const u=new URL(a.href),to=decodeURIComponent(u.pathname),sub=u.searchParams.get("subject")||"Brandbook – pytanie";ms=to+"\n"+sub;
+$("#mlt").textContent=to;$("#mls").textContent=sub;$("#mlo").href=`https://outlook.office.com/mail/deeplink/compose?to=${encodeURIComponent(to)}&subject=${encodeURIComponent(sub)}`;$("#mld").href=`mailto:${to}?subject=${encodeURIComponent(sub)}`;$("#mlc").textContent="Kopiuj adres i temat";md.showModal()});
+$("#mlc").onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText(ms)}catch(e){ok=false}$("#mlc").textContent=ok?"Skopiowano":"Zaznacz i skopiuj adres powyżej"};
 $$("dialog").forEach(d=>d.addEventListener("click",e=>{if(e.target===d||e.target.closest(".cl"))d.close()}));
 })();
