@@ -2,11 +2,13 @@
 
 Statyczna strona (HTML, CSS, JS), bez instalacji i budowania. Adres po publikacji: `https://adamdeerdesign.github.io/brandbook/`
 
+## Jak wysłać zmiany
+Kliknij dwa razy **Wyślij na GitHub.command** w tym folderze. Strona zaktualizuje się po 1–2 minutach.
+
 ## Jak dodać plik do pobrania
-1. Wejdź do folderu `pliki` → **Add file → Upload files** → wgraj plik → **Commit changes**. Nazwa bez polskich znaków i spacji, np. `broszura-2027.pdf`.
-2. Otwórz `js/pliki.js` → ikona ołówka.
-3. Znajdź pozycję i wpisz ścieżkę: `plik:"pliki/broszura-2027.pdf"`. Może to być też link do Figmy: `plik:"https://www.figma.com/..."`.
-4. **Commit changes**. Po chwili na stronie zamiast „Poproś o plik” pojawi się „Pobierz”.
+1. Skopiuj plik do folderu `pliki`. Nazwa bez polskich znaków i spacji, np. `broszura-2027.pdf`, do 100 MB.
+2. Otwórz `js/pliki.js` w edytorze tekstu i przy właściwej pozycji wpisz ścieżkę: `plik:"pliki/broszura-2027.pdf"`. Może to być też link do Figmy: `plik:"https://www.figma.com/..."`.
+3. Zapisz i uruchom **Wyślij na GitHub.command**. Zamiast „Poproś o plik” pojawi się „Pobierz”.
 
 ## Co gdzie jest
 - `*.html` – strony
