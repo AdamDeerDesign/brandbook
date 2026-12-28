@@ -55,7 +55,7 @@ h3{font-weight:500;font-size:clamp(20px,2vw,28px);line-height:1.28;letter-spacin
 .sub{display:flex;gap:28px;overflow-x:auto;scrollbar-width:none;border-top:1px solid var(--lin);padding-top:14px;margin-top:36px;font-size:14px;font-weight:500;color:var(--gra)}
 .sub a{text-decoration:none;white-space:nowrap;padding:6px 0}.sub a:hover{color:var(--ink)}
 .ph{position:relative;min-height:min(86svh,860px);display:flex;align-items:flex-end;color:#fff;background:#222;overflow:hidden}
-.ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph>img,.ph picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28),rgba(0,0,0,.06) 22%,rgba(0,0,0,.12) 42%,rgba(0,0,0,.86))}
 .ph .w{position:relative;z-index:1;width:100%;display:grid;gap:20px;padding-block:40px}
 .ph h1{max-width:9.5em}.ph p{max-width:27em}
@@ -190,3 +190,4 @@ figure.im>div{overflow:hidden}
 .hero .w>div:first-child{display:grid;gap:20px}
 .sub a{flex:none}
 .ig{background:none;border:0;gap:0;padding:0 1px 1px 0}.ig button{border:1px solid var(--lin);margin:0 -1px -1px 0}
+@media(min-width:700px){.ph-m::after{background:linear-gradient(180deg,rgba(0,0,0,.3),rgba(0,0,0,.12) 24%,rgba(0,0,0,.5) 52%,rgba(0,0,0,.8) 78%,rgba(0,0,0,.94))}}
