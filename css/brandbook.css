@@ -194,3 +194,7 @@ figure.im>div{overflow:hidden}
 
 /* okno e-mail */
 #ml{width:min(92vw,480px);padding:32px 28px 28px}#ml h3{padding-right:44px}#ml dl{display:grid;grid-template-columns:56px 1fr;gap:6px 12px;margin:20px 0 24px;font-size:14px}#ml dt{color:var(--gra)}#ml dd{overflow-wrap:anywhere}#ml .btn{width:100%;margin-top:10px}
+
+/* trzy role burgundu: całe grafiki, równa wysokość */
+.rb{display:grid;gap:32px}.rb1{aspect-ratio:585/822;overflow:hidden;position:relative}.rb1 img{width:200.9%;max-width:none;margin:-.2% 0 0 -.2%}.rb1::after{content:"";position:absolute;inset:0;border:1px solid var(--lin)}.rb2 img{width:100%;aspect-ratio:496/883}.rb3{aspect-ratio:1}
+@media(min-width:700px){.rb{grid-template-columns:7117fr 5617fr 7800fr}.rb3{aspect-ratio:78/100}}
