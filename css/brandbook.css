@@ -200,8 +200,10 @@ figure.im>div{overflow:hidden}
 
 /* start: okładka */
 .ok{padding:32px 0 0}.ok .w{display:grid;gap:28px}.ok h1{font-size:min(14.2vw,96px);line-height:1;letter-spacing:-.04em;margin-left:-.03em}.ok img{order:1;width:calc(100% + 2*var(--g));max-width:none;margin-inline:calc(-1*var(--g));aspect-ratio:390/300;object-fit:cover}.ok-t{order:2;display:grid;gap:18px;justify-items:start}.ok-t p{max-width:23em}
-@media(min-width:800px){.ok{padding-top:48px}.ok .w{grid-template-columns:368fr 856fr;gap:48px 72px}.ok h1{grid-column:1/-1;font-size:min(9.45vw,136px);line-height:.98}.ok-t{order:1;align-self:end;gap:32px}.ok img{order:2;width:calc(100% + var(--g));margin:0;aspect-ratio:928/600}}
-@media(min-width:1000px){.ok img{width:calc(100% + max(0px,72px - max(0px,100vw - 1440px)/2))}}
+@media(min-width:800px){.ok{padding-top:56px}.ok .w{gap:24px}.ok h1{font-size:5.84vw;line-height:1.04;letter-spacing:-.03em}.ok-t{order:1}.ok img{order:2;width:100%;margin:12px 0 0;aspect-ratio:auto;height:min(clamp(440px,100svh - 371px,729px),62vw);object-position:50% 50%}}
+@media(min-width:1000px){.ok{padding-top:48px}.ok h1{font-size:5.6vw}}
+@media(min-width:1200px){.ok .w{grid-template-columns:minmax(0,1fr) clamp(290px,26.4vw,380px);gap:40px clamp(48px,6.6vw,96px)}.ok h1{grid-column:auto}.ok-t{align-self:end;gap:12px}.ok img{grid-column:1/-1;margin:0}}
+@media(min-width:1440px){.ok h1{font-size:84px}}
 
 /* marka */
 .mk{padding:56px 0 0}.mk h1{font-size:clamp(38px,5.84vw,84px);line-height:1.04}.mk .w,.mk-h{display:grid;gap:24px}.mk .w{gap:36px}.mk-h p{max-width:24em}
@@ -215,4 +217,4 @@ figure.im>div{overflow:hidden}
 @media(min-width:1000px){.mk h1{font-size:5.6vw}}
 @media(min-width:1200px){.mk-h{grid-template-columns:minmax(0,1fr) clamp(290px,26.4vw,380px);gap:clamp(48px,6.6vw,96px);align-items:end}}
 @media(min-width:1440px){.mk h1{font-size:84px}}
-@media(min-width:1000px) and (max-width:1199px){.ok h1{font-size:calc((100vw - 144px)/9.4)}.split[style*="--c"]{--c:minmax(0,44fr) minmax(0,56fr);gap:56px}.links a{grid-template-columns:170px 1fr 24px}}
+@media(min-width:1000px) and (max-width:1199px){.split[style*="--c"]{--c:minmax(0,44fr) minmax(0,56fr);gap:56px}.links a{grid-template-columns:170px 1fr 24px}}
