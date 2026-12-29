@@ -22,7 +22,7 @@ window.PLIKI=[
 {id:"meta",          grupa:"Social media i reklamy", tytul:"Reklamy Meta", opis:"Trzy motywy, trzy formaty", format:"Figma", plik:""},
 {id:"display",       grupa:"Social media i reklamy", tytul:"Google Display", opis:"Dziewięć rozmiarów", format:"Figma", plik:""},
 {id:"broszura",      grupa:"Druk", tytul:"Broszura 2027", opis:"A4, wersja 3.2", format:"PDF", plik:""},
-{id:"wizytowka",     grupa:"Druk", tytul:"Wizytówka", opis:"90 × 50 mm, awers i dwa rewersy", format:"AI · PDF", plik:""},
+{id:"wizytowka",     grupa:"Druk", tytul:"Wizytówka", opis:"90 × 50 mm, awers i rewers", format:"AI · PDF", plik:""},
 {id:"teczka",        grupa:"Druk", tytul:"Teczka", opis:"Okładka i wnętrze z kieszenią A4", format:"AI · PDF", plik:""},
 {id:"papier",        grupa:"Druk", tytul:"Papier firmowy", opis:"A4, strona pierwsza i kolejna", format:"AI · PDF", plik:""},
 {id:"prezentacja",   grupa:"Prezentacje", tytul:"Szablon prezentacji", opis:"Wersja 5, 48 układów", format:"POTX", plik:""}
